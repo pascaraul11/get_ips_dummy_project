@@ -1,6 +1,10 @@
-"""main module"""
+"""main module for the git session"""
 
 
-def get_name_and_age() -> str:
+def get_ip_addresses() -> list:
     """dummy function"""
-    return "Dan is 30 years old"
+    return ["10.111.211.44", "10.111.211.46"]
+
+if __name__ == "__main__":
+    ips =get_ip_addresses()
+    print(ips)
